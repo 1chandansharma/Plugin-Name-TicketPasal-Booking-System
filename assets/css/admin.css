@@ -1,0 +1,46 @@
+/* ═══ TICKETPASAL ADMIN STYLES ══════════════════════════ */
+
+/* Meta box improvements */
+#tps_inquiry_info .inside,
+#tps_price_upload .inside,
+#tps_payment_receipt .inside,
+#tps_ticket_upload .inside,
+#tps_booking_status .inside {
+    padding: 8px;
+    margin: 0;
+}
+
+/* Make meta boxes stand out */
+#tps_price_upload {
+    border: 2px solid #e5e7eb;
+}
+
+#tps_booking_status {
+    border: 2px solid #e5e7eb;
+}
+
+/* Notification buttons in meta box */
+.tps-notify-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 0 0;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 10px;
+}
+
+.tps-notify-btn {
+    width: 100%;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: opacity .2s;
+    text-align: left;
+}
+.tps-notify-btn:hover { opacity: .85; }
+.tps-notify-btn-price  { background: #dbeafe; color: #1e40af; }
+.tps-notify-btn-ticket { background: #d1fae5; color: #065f46; }
+.tps-notify-btn-resend { background: #f3f4f6; color: #374151; }
